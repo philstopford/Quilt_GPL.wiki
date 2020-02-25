@@ -75,3 +75,8 @@ Relative array rotations can be defined, to non-array or array elements, with th
 ![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_rel_rot_3.png)
 ![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_rel_rot_4.png)
 
+Navigating around the pattern, you can simply drag in the viewport, or type in specific X,Y or pattern number values. The output (to GDSII or Oasis) is hierarchical with the pattern view being fully consistent with the output to disk.
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/patnum.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/hierarchical_oasis_2.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/hierarchical_oasis_3.png)
