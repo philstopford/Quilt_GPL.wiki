@@ -1,4 +1,4 @@
-Quilt is a production-proven, high performance pattern generator that writes to hierarchical GDSII and Oasis files. The tool also works with the DOE system in Variance (3.5.1 or later). It is available on Windows, macOS and Linux, running on top of .NET Core 3.1
+Quilt is a production-proven, high performance pattern generator that writes to hierarchical GDSII and Oasis files. The tool also works with the DOE system in [Variance](https://github.com/philstopford/Variance_GPL)(3.5.1 or later). It is available on Windows, macOS and Linux, running on top of .NET Core 3.1
 
 A quilt is an array of patterns. Each pattern consist of individual pattern elements. Each pattern in the quilt is unique. The quilt represents a factorial across all variations of the pattern elements that the user has configured. The patterns are placed in a uniform grid, with the interval in each axis coming from the largest pattern.
 
