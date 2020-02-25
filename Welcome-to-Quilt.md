@@ -44,9 +44,21 @@ For relative rotation, the pivot point from the reference element can be used, i
 ![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation_pivot_3.png)
 ![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation_pivot_4.png)
 
-You can also configure arrays within the pattern element, and array definitions can be referenced across pattern elements.
+Pattern elements can also be flipped, and the reference position responds accordingly:
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/flip_1.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/flip_2.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/flip_3.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/flip_4.png)
+
+
+You can also configure arrays within the pattern element:
 
 ![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_1.png)
+
+Array definitions can be referenced across pattern elements.
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_rel.png)
 
 Arrays are built after any rotation of the element:
 
@@ -55,3 +67,11 @@ Arrays are built after any rotation of the element:
 and can also be rotated themselves:
 
 ![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_3.png)
+
+Relative array rotations can be defined, to non-array or array elements, with the ability to use the reference element's pivot point if desired:
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_rel_rot_1.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_rel_rot_2.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_rel_rot_3.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_rel_rot_4.png)
+
