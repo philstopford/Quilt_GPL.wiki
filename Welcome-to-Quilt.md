@@ -1,0 +1,57 @@
+Quilt is a production-proven, high performance pattern generator that writes to hierarchical GDSII and Oasis files. The tool also works with the DOE system in Variance (3.5.1 or later). It is available on Windows, macOS and Linux, running on top of .NET Core 3.1
+
+A quilt is an array of patterns. Each pattern consist of individual pattern elements. Each pattern in the quilt is unique. The quilt represents a factorial across all variations of the pattern elements that the user has configured. The patterns are placed in a uniform grid, with the interval in each axis coming from the largest pattern.
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/quilt_demo_3.png)
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/quilt_demo_4.png)
+
+You can view input, as above, which show the individual components of each pattern element (color-coded) or the final result:
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/quilt_demo_4_final.png)
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/quilt_demo_4_fill.png)
+
+Quilt offers multiple primitives (box, L, T, X, U, and S) as well as text (for contact annotation, enabling electrical analysis in offline tools).
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/box_40x30_out.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/Lshape_out.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/Tshape_out.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/Xshape_out.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/Ushape_out.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/Sshape_out.png)
+
+For each of X and Y, you can specify offsets, increments and steps. For patterns with more than one pattern element, you can specify relative positioning using the drop-down.
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/offset_worldOrigin.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/offset_relative.png)
+
+The relative positioning system can also use subshapes' components within the reference pattern element, as shown below.
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/offset_relative_hmiddle.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/offset_relative_hright_vtop_subshape.png)
+
+Rotation, including relative rotation, is available:
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/rotation.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation_2.png)
+
+For relative rotation, the pivot point from the reference element can be used, if desired:
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation_pivot_1.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation_pivot_2.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation_pivot_3.png)
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/relative_rotation_pivot_4.png)
+
+You can also configure arrays within the pattern element, and array definitions can be referenced across pattern elements.
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_1.png)
+
+Arrays are built after any rotation of the element:
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_2.png)
+
+and can also be rotated themselves:
+
+![](https://github.com/philstopford/Quilt_GPL/blob/master/Documentation/images/array_3.png)
